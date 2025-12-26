@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percentage calculter</title>
+</head>
+
+  <body>
+
+    <form onsubmit=" calpercentage();return false">
+      <diV>
+       <diV>
+         <label for="obtmarks">obtained marks</label> 
+       </diV>
+     <div>
+        <input type="number" name="obtmarks" id="obtmarks">
+     </div>
+
+
+      </diV>
+        <diV>
+       <diV>
+         <label for="totmarks">total marks</label> 
+       </diV>
+     <div>
+        <input type="number" name="totmarks" id="totmarks">
+     </div>
+      </diV>
+      
+      <button type="submit">calculate</button>
+
+    </form>
+    <div id="result"></div>
+
+  </body>
+
+    <script>
+      
+      function calpercentage()
+      {
+        const obtmarksRef=document.getElementById("obtmarks")
+         const totmarksRef=document.getElementById("totmarks")
+         console.log(obtmarksRef.value)
+          console.log(typeof totmarksRef.value)
+
+          //Type casating
+          const obtmarks=Number(obtmarksRef.value);
+            const totmarks=Number(totmarksRef.value);
+
+            const percentage=(obtmarks/totmarks)*100;
+             resultDivRef=document.getElementById("result");
+             resultDivRef.textContent=percentage;
+          
+        }
+      
+
+
+    </script>
+</body>
+</html>
